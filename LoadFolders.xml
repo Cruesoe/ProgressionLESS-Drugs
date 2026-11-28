@@ -26,7 +26,6 @@
     <li>/</li>
     <li>Common</li>
 
-    <!-- General -->
     <li IfModActive="vanillaracesexpanded.genie">Common/Mods and Shit/VRE Genie</li>
     <li IfModActive="vanillaexpanded.vbrewe">Common/Mods and Shit/VE Brewing</li>
     <li IfModActive="DirtbagActual.PackYourCraw">Common/Mods and Shit/Pack Your Craw</li>
