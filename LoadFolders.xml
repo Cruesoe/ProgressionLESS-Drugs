@@ -2,8 +2,6 @@
   <v1.6>
     <li>/</li>
     <li>Common</li>
-
-    <!-- General -->
     <li IfModActive="vanillaracesexpanded.genie">Common/Mods and Shit/VRE Genie</li>
     <li IfModActive="vanillaexpanded.vbrewe">Common/Mods and Shit/VE Brewing</li>
     <li IfModActive="DirtbagActual.PackYourCraw">Common/Mods and Shit/Pack Your Craw</li>
@@ -19,14 +17,10 @@
     <li IfModActive="Papito.MedicinesPlus.AT">Common/Mods and Shit/Medicines Plus</li>
     <li IfModActive="onofre150.me.vaccines">Common/Mods and Shit/Medical Expansion Vaccines</li>
     <li IfModActive="onofre150.me.addictions">Common/Mods and Shit/Medical Expansion Addiction Treatment</li>
-
-
   </v1.6>
   <v1.7>
     <li>/</li>
     <li>Common</li>
-
-    <!-- General -->
     <li IfModActive="vanillaracesexpanded.genie">Common/Mods and Shit/VRE Genie</li>
     <li IfModActive="vanillaexpanded.vbrewe">Common/Mods and Shit/VE Brewing</li>
     <li IfModActive="DirtbagActual.PackYourCraw">Common/Mods and Shit/Pack Your Craw</li>
@@ -42,7 +36,5 @@
     <li IfModActive="Papito.MedicinesPlus.AT">Common/Mods and Shit/Medicines Plus</li>
     <li IfModActive="onofre150.me.vaccines">Common/Mods and Shit/Medical Expansion Vaccines</li>
     <li IfModActive="onofre150.me.addictions">Common/Mods and Shit/Medical Expansion Addiction Treatment</li>
-
-
   </v1.7>
 </loadFolders>
