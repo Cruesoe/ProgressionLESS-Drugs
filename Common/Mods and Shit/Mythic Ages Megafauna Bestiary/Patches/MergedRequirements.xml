@@ -3,58 +3,24 @@
 
   <!-- Research these recipes needed beyond their merged research project -->
   <Operation Class="PatchOperationConditional">
-    <success>Always</success>
-    <xpath>Defs/RecipeDef[defName="MA_Make_HellboarLiverPotion"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="MA_Make_HellboarLiverPotion"]/researchPrerequisites</xpath>
-      <value>
-        <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Alchemy</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="MA_Make_HellboarLiverPotion"]</xpath>
-      <value>
-        <researchPrerequisites>
-          <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Alchemy</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <success>Always</success>
-    <xpath>Defs/RecipeDef[defName="MA_Make_ScarodonHeartPotion"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="MA_Make_ScarodonHeartPotion"]/researchPrerequisites</xpath>
-      <value>
-        <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Alchemy</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="MA_Make_ScarodonHeartPotion"]</xpath>
-      <value>
-        <researchPrerequisites>
-          <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Alchemy</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <success>Always</success>
-    <xpath>Defs/RecipeDef[defName="MA_Make_SivaDustIvoryPotion"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="DankPyon_Alchemy"]</xpath>
+    <match Class="PatchOperationConditional">
       <xpath>Defs/RecipeDef[defName="MA_Make_SivaDustIvoryPotion"]/researchPrerequisites</xpath>
-      <value>
-        <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Alchemy</li>
-      </value>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/RecipeDef[defName="MA_Make_SivaDustIvoryPotion"]/researchPrerequisites</xpath>
+        <value>
+          <li>Ferny_SivaDustIvory</li>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RecipeDef[defName="MA_Make_SivaDustIvoryPotion"]</xpath>
+        <value>
+          <researchPrerequisites>
+            <li>Ferny_SivaDustIvory</li>
+          </researchPrerequisites>
+        </value>
+      </nomatch>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>Defs/RecipeDef[defName="MA_Make_SivaDustIvoryPotion"]</xpath>
-      <value>
-        <researchPrerequisites>
-          <li MayRequire="dankpyon.medieval.overhaul">DankPyon_Alchemy</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <success>Always</success>
